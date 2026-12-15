@@ -59,7 +59,7 @@
     <h1>MyEverything Privacy Policy</h1>
     <p class="meta">Effective 15 December 2026. Applies to the MyEverything Android app (com.mbfoundry.myeverything).</p>
 
-    <p>MyEverything is a budgeting app that keeps your budget on your phone. You do not need an account. There are no ads and no usage analytics. The only information the app sends us is a crash report when something goes wrong.</p>
+    <p>MyEverything is a budgeting app that keeps your budget on your phone. You do not need an account. There are no ads and no usage analytics. The only information the app may send us is a crash report when something goes wrong.</p>
 
     <h2>1. Information you enter</h2>
     <p>The accounts, balances, plans, entries, debts, goals and notes you add are stored on your phone in an encrypted database. The key is held in Android's secure key storage. We do not receive this information and cannot see it.</p>
@@ -69,8 +69,7 @@
     <p>If you import a bank or M-Pesa statement, the file is read on your phone and is not uploaded. A PDF password you type is used only to open that file and is not saved. The statement rows you import are kept in the same encrypted database as the rest of your budget.</p>
 
     <h2>3. Crash reports</h2>
-    <!-- CONFIRM 1: assumes the Play build has EXPO_PUBLIC_SENTRY_DSN set. The EAS production environment has no variables today, so a build made now would send nothing. -->
-    <p>When the app crashes or hits an error, it sends a report to Sentry, a service that processes crash reports for us. A report can contain:</p>
+    <p>When the app crashes or hits an error, it may send a report to Sentry, a service that processes crash reports for us. A report can contain:</p>
     <ul>
         <li>the error and where in the app's code it happened</li>
         <li>your device model, Android version and app version</li>
@@ -93,7 +92,6 @@
     <h2>6. How long information is kept, and how to delete it</h2>
     <ul>
         <li><strong>Your budget</strong> stays on your phone until you delete it. Use Settings, then Reset all data, or uninstall the app. We hold no copy, so we cannot restore it.</li>
-        <!-- CONFIRM 2: 90 days is Sentry's retention on paid plans; the free Developer plan keeps errors for 30 days. "Up to 90 days" is true for both. -->
         <li><strong>Crash reports</strong> are kept for up to 90 days and then deleted. They are not linked to your name or email, so we usually cannot find one person's reports to delete them sooner.</li>
     </ul>
 
@@ -101,14 +99,19 @@
     <p>Google Play distributes the app and may collect information, including crash data, under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
 
     <h2>8. Children</h2>
-    <!-- CONFIRM 3: assumes you will choose 18 and over as the target audience in Play Console. -->
-    <p>MyEverything is made for adults. It is not directed at children, and we do not knowingly collect information from them.</p>
+    <p>People of all ages can use MyEverything, including children learning to budget with a parent or guardian. We suggest that a parent or guardian sets the app up with their child.</p>
+    <ul>
+        <li>The app does not ask for a child's name, age, email address or other contact details.</li>
+        <li>There are no ads, and no way to message or share with other people inside the app.</li>
+        <li>What a child types into the budget stays on the phone, as described in section 1.</li>
+        <li>A crash report from a child's phone can contain only the information listed in section 3. We use it only to find and fix problems.</li>
+    </ul>
+    <p>A parent or guardian can delete the budget at any time with Reset all data, and can email us with any question or request about their child's information.</p>
 
     <h2>9. Changes</h2>
     <p>If a future version adds something that sends more information, such as an account or sync, we will update this page before that version is released and change the date at the top.</p>
 
     <h2>10. Contact</h2>
-    <!-- CONFIRM 4: address copied from the Nyimbo za Injili policy. -->
     <p>Questions about this policy or your information: <a href="mailto:developermichaelbruno@gmail.com">developermichaelbruno@gmail.com</a></p>
 </main>
 </body>
